@@ -1,0 +1,18 @@
+warp-on-metal
+Copyright 2026 the warp-on-metal authors
+
+This product runs, and at run time rewrites into the Metal Shading Language, the C++ that NVIDIA Warp generates for its
+kernels and NVIDIA Warp's native headers (https://github.com/NVIDIA/warp, Apache License 2.0,
+Copyright (c) NVIDIA CORPORATION & AFFILIATES).
+
+Its kernels in src/warp_on_metal/mujoco_warp_kernels.py replace kernels of MuJoCo Warp
+(https://github.com/google-deepmind/mujoco_warp, Apache License 2.0, Copyright DeepMind Technologies Limited). Those in
+src/warp_on_metal/newton_kernels.py work with Newton (https://github.com/newton-physics/newton, Apache License 2.0,
+Copyright the Newton developers), and two of them are adapted from Newton's own code: `sap_broadphase` from
+newton/_src/geometry/broad_phase_sap.py (its checks reordered, its excluded pairs searched per shape) and
+`articulation_fk_by_lanes` from newton/_src/sim/articulation.py (its joints by the lanes of a SIMD group).
+
+The example simulates MuJoCo Menagerie's Unitree Go2 model (https://github.com/google-deepmind/mujoco_menagerie,
+BSD 3-Clause License), which it downloads with robot_descriptions, and the Unitree G1 and ANYbotics ANYmal C models of
+newton-assets (https://github.com/newton-physics/newton-assets), which it downloads with Newton; no model is part of
+this repository.

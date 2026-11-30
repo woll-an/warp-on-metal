@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="285" viewBox="0 0 720 285" role="img" aria-label="Samples per second of the M5 Pro's GPU and an NVIDIA L4 at 64, 256, 1,024 and 4,096 robots. G1: 6,740 against 10,299 (65%), 18,195 against 29,372 (62%), 32,789 against 62,388 (53%), 43,471 against 77,995 (56%). Go2: 14,600 against 22,620 (65%), 47,839 against 61,674 (78%), 91,487 against 112,552 (81%), 127,823 against 129,188 (99%). ANYmal C: 12,547 against 23,967 (52%), 43,889 against 71,418 (61%), 88,460 against 143,681 (62%), 125,802 against 176,137 (71%).">
+<style>
+  :root { --paper: #f3efe6; --paper-2: #e9e3d6; --ink: #17161a; --ink-2: #4a4750; --ink-3: #807b86; --rule: #d6cfc0;
+          --accent: #e8551e; --accent-ink: #b8400f;
+          --serif: "Instrument Serif", "Iowan Old Style", Georgia, serif;
+          --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace; }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper: #131317; --paper-2: #1c1c22; --ink: #ece8df; --ink-2: #b9b4ab; --ink-3: #85817b; --rule: #2c2b31;
+            --accent: #ff6a33; --accent-ink: #ff8a5c; }
+  }
+  .s { fill: none; stroke: var(--ink); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .s-thin { stroke-width: 1.25; }
+  .s-mute { stroke: var(--ink-3); }
+  .s-acc { stroke: var(--accent); }
+  .s-teal { stroke: #2a9d8f; }
+  .s-gold { stroke: #e9b949; }
+  .dash { stroke-dasharray: 5 5; }
+  .f-paper { fill: var(--paper-2); }
+  .f-bg { fill: var(--paper); }
+  .f-ink { fill: var(--ink); }
+  .f-mute { fill: var(--ink-3); }
+  .f-rule { fill: var(--rule); }
+  .f-acc { fill: var(--accent); }
+  .f-teal { fill: #2a9d8f; }
+  .f-gold { fill: #e9b949; }
+  .t { font: 500 13px var(--mono); fill: var(--ink-2); }
+  .t-serif { font: italic 400 20px var(--serif); fill: var(--ink); }
+  .t-acc { fill: var(--accent-ink); }
+</style>
+        <text x="60" y="22" class="t-serif">G1</text>
+        <text x="260" y="22" text-anchor="end" class="t">35 DoFs</text>
+        <line x1="60" x2="260" y1="230.0" y2="230.0" class="s s-thin s-mute"/>
+        <text x="50" y="234.0" text-anchor="end" class="t">0</text>
+        <line x1="60" x2="260" y1="180.0" y2="180.0" class="s s-thin s-mute dash"/>
+        <text x="50" y="184.0" text-anchor="end" class="t">50k</text>
+        <line x1="60" x2="260" y1="130.0" y2="130.0" class="s s-thin s-mute dash"/>
+        <text x="50" y="134.0" text-anchor="end" class="t">100k</text>
+        <line x1="60" x2="260" y1="80.0" y2="80.0" class="s s-thin s-mute dash"/>
+        <text x="50" y="84.0" text-anchor="end" class="t">150k</text>
+        <rect x="66.0" y="223.3" width="18" height="6.7" class="f-acc"><title>G1, M5 Pro GPU, 64 robots: 6,740 samples/s</title></rect>
+        <rect x="86.0" y="219.7" width="18" height="10.3" class="f-mute"><title>G1, NVIDIA L4, 64 robots: 10,299 samples/s</title></rect>
+        <text x="85.0" y="211.7" text-anchor="middle" class="t t-acc" style="font-size:12px">65%</text>
+        <text x="85.0" y="250" text-anchor="middle" class="t" style="font-size:12px">64</text>
+        <rect x="116.0" y="211.8" width="18" height="18.2" class="f-acc"><title>G1, M5 Pro GPU, 256 robots: 18,195 samples/s</title></rect>
+        <rect x="136.0" y="200.6" width="18" height="29.4" class="f-mute"><title>G1, NVIDIA L4, 256 robots: 29,372 samples/s</title></rect>
+        <text x="135.0" y="192.6" text-anchor="middle" class="t t-acc" style="font-size:12px">62%</text>
+        <text x="135.0" y="250" text-anchor="middle" class="t" style="font-size:12px">256</text>
+        <rect x="166.0" y="197.2" width="18" height="32.8" class="f-acc"><title>G1, M5 Pro GPU, 1,024 robots: 32,789 samples/s</title></rect>
+        <rect x="186.0" y="167.6" width="18" height="62.4" class="f-mute"><title>G1, NVIDIA L4, 1,024 robots: 62,388 samples/s</title></rect>
+        <text x="185.0" y="159.6" text-anchor="middle" class="t t-acc" style="font-size:12px">53%</text>
+        <text x="185.0" y="250" text-anchor="middle" class="t" style="font-size:12px">1,024</text>
+        <rect x="216.0" y="186.5" width="18" height="43.5" class="f-acc"><title>G1, M5 Pro GPU, 4,096 robots: 43,471 samples/s</title></rect>
+        <rect x="236.0" y="152.0" width="18" height="78.0" class="f-mute"><title>G1, NVIDIA L4, 4,096 robots: 77,995 samples/s</title></rect>
+        <text x="235.0" y="144.0" text-anchor="middle" class="t t-acc" style="font-size:12px">56%</text>
+        <text x="235.0" y="250" text-anchor="middle" class="t" style="font-size:12px">4,096</text>
+        <text x="285" y="22" class="t-serif">Go2</text>
+        <text x="485" y="22" text-anchor="end" class="t">18 DoFs</text>
+        <line x1="285" x2="485" y1="230.0" y2="230.0" class="s s-thin s-mute"/>
+        <line x1="285" x2="485" y1="180.0" y2="180.0" class="s s-thin s-mute dash"/>
+        <line x1="285" x2="485" y1="130.0" y2="130.0" class="s s-thin s-mute dash"/>
+        <line x1="285" x2="485" y1="80.0" y2="80.0" class="s s-thin s-mute dash"/>
+        <rect x="291.0" y="215.4" width="18" height="14.6" class="f-acc"><title>Go2, M5 Pro GPU, 64 robots: 14,600 samples/s</title></rect>
+        <rect x="311.0" y="207.4" width="18" height="22.6" class="f-mute"><title>Go2, NVIDIA L4, 64 robots: 22,620 samples/s</title></rect>
+        <text x="310.0" y="199.4" text-anchor="middle" class="t t-acc" style="font-size:12px">65%</text>
+        <text x="310.0" y="250" text-anchor="middle" class="t" style="font-size:12px">64</text>
+        <rect x="341.0" y="182.2" width="18" height="47.8" class="f-acc"><title>Go2, M5 Pro GPU, 256 robots: 47,839 samples/s</title></rect>
+        <rect x="361.0" y="168.3" width="18" height="61.7" class="f-mute"><title>Go2, NVIDIA L4, 256 robots: 61,674 samples/s</title></rect>
+        <text x="360.0" y="160.3" text-anchor="middle" class="t t-acc" style="font-size:12px">78%</text>
+        <text x="360.0" y="250" text-anchor="middle" class="t" style="font-size:12px">256</text>
+        <rect x="391.0" y="138.5" width="18" height="91.5" class="f-acc"><title>Go2, M5 Pro GPU, 1,024 robots: 91,487 samples/s</title></rect>
+        <rect x="411.0" y="117.4" width="18" height="112.6" class="f-mute"><title>Go2, NVIDIA L4, 1,024 robots: 112,552 samples/s</title></rect>
+        <text x="410.0" y="109.4" text-anchor="middle" class="t t-acc" style="font-size:12px">81%</text>
+        <text x="410.0" y="250" text-anchor="middle" class="t" style="font-size:12px">1,024</text>
+        <rect x="441.0" y="102.2" width="18" height="127.8" class="f-acc"><title>Go2, M5 Pro GPU, 4,096 robots: 127,823 samples/s</title></rect>
+        <rect x="461.0" y="100.8" width="18" height="129.2" class="f-mute"><title>Go2, NVIDIA L4, 4,096 robots: 129,188 samples/s</title></rect>
+        <text x="460.0" y="92.8" text-anchor="middle" class="t t-acc" style="font-size:12px">99%</text>
+        <text x="460.0" y="250" text-anchor="middle" class="t" style="font-size:12px">4,096</text>
+        <text x="510" y="22" class="t-serif">ANYmal C</text>
+        <text x="710" y="22" text-anchor="end" class="t">18 DoFs</text>
+        <line x1="510" x2="710" y1="230.0" y2="230.0" class="s s-thin s-mute"/>
+        <line x1="510" x2="710" y1="180.0" y2="180.0" class="s s-thin s-mute dash"/>
+        <line x1="510" x2="710" y1="130.0" y2="130.0" class="s s-thin s-mute dash"/>
+        <line x1="510" x2="710" y1="80.0" y2="80.0" class="s s-thin s-mute dash"/>
+        <rect x="516.0" y="217.5" width="18" height="12.5" class="f-acc"><title>ANYmal C, M5 Pro GPU, 64 robots: 12,547 samples/s</title></rect>
+        <rect x="536.0" y="206.0" width="18" height="24.0" class="f-mute"><title>ANYmal C, NVIDIA L4, 64 robots: 23,967 samples/s</title></rect>
+        <text x="535.0" y="198.0" text-anchor="middle" class="t t-acc" style="font-size:12px">52%</text>
+        <text x="535.0" y="250" text-anchor="middle" class="t" style="font-size:12px">64</text>
+        <rect x="566.0" y="186.1" width="18" height="43.9" class="f-acc"><title>ANYmal C, M5 Pro GPU, 256 robots: 43,889 samples/s</title></rect>
+        <rect x="586.0" y="158.6" width="18" height="71.4" class="f-mute"><title>ANYmal C, NVIDIA L4, 256 robots: 71,418 samples/s</title></rect>
+        <text x="585.0" y="150.6" text-anchor="middle" class="t t-acc" style="font-size:12px">61%</text>
+        <text x="585.0" y="250" text-anchor="middle" class="t" style="font-size:12px">256</text>
+        <rect x="616.0" y="141.5" width="18" height="88.5" class="f-acc"><title>ANYmal C, M5 Pro GPU, 1,024 robots: 88,460 samples/s</title></rect>
+        <rect x="636.0" y="86.3" width="18" height="143.7" class="f-mute"><title>ANYmal C, NVIDIA L4, 1,024 robots: 143,681 samples/s</title></rect>
+        <text x="635.0" y="78.3" text-anchor="middle" class="t t-acc" style="font-size:12px">62%</text>
+        <text x="635.0" y="250" text-anchor="middle" class="t" style="font-size:12px">1,024</text>
+        <rect x="666.0" y="104.2" width="18" height="125.8" class="f-acc"><title>ANYmal C, M5 Pro GPU, 4,096 robots: 125,802 samples/s</title></rect>
+        <rect x="686.0" y="53.9" width="18" height="176.1" class="f-mute"><title>ANYmal C, NVIDIA L4, 4,096 robots: 176,137 samples/s</title></rect>
+        <text x="685.0" y="45.9" text-anchor="middle" class="t t-acc" style="font-size:12px">71%</text>
+        <text x="685.0" y="250" text-anchor="middle" class="t" style="font-size:12px">4,096</text>
+        <rect x="60" y="262" width="12" height="12" class="f-acc"/><text x="80" y="272" class="t">M5 Pro GPU (Metal)</text>
+        <rect x="250" y="262" width="12" height="12" class="f-mute"/><text x="270" y="272" class="t">NVIDIA L4 (CUDA)</text>
+        <text x="710" y="272" text-anchor="end" class="t t-acc">%: M5 Pro / L4</text>
+      </svg>
